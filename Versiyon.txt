@@ -1,12 +1,14 @@
-1.0.31
-Programdan e-Arşiv fatura kesme (SMS onaylı), müfettiş yazılarına hazır cevap paketi, e-Fatura entegratörü (Anadolu Dönüşüm / Hızlı) bağlantısı, ortakların kişisel e-Tebligat takibi ve e-Defter / e-posta iyileştirmeleri.
-• e-Arşiv fatura kesme
-• Fatura kes tek pencerede
-• Müfettiş yazıları
-• Müfettişe hazır cevap paketi
-• e-Fatura entegratörü (Anadolu Dönüşüm / Hızlı)
-• Kişisel e-Tebligat takibi
-• e-Defter: terminaldeki büyük defterler
-• E-posta eşleşmesi öğrenir
-• Uzun işlemde bekleme penceresi
-• Daha sade menü
+1.0.32
+Müfettiş yazıları için KDV düzeltme beyannamesi (BDP XML, bütün sürümler) ve e-Beyanname'ye yükleme, işletme defterli mükelleflerde Defter Beyan dökümü, satış bilgisi isteyen yazılara hazır cevap ve daha hızlı müfettiş ekranları.
+• KDV düzeltme listesi
+• Düzeltme beyannamesi (BDP XML)
+• e-Beyanname'ye yükleme
+• Düzeltme verilmiş ay kilitlenmez
+• İşletme defteri: Defter Beyan
+• Satış bilgisi isteyen yazı
+• Müfettiş yazıları listesi
+• Daha hızlı müfettiş ekranları
+• Yeni e-Beyan KDV beyannameleri okunuyor
+• SGK e-Tebligat: bütün e-Devlet hesapları
+• Eski klasörden evrak aktarma
+• Diğer
