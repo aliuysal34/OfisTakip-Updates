@@ -1,14 +1,9 @@
-1.0.32
-Müfettiş yazıları için KDV düzeltme beyannamesi (BDP XML, bütün sürümler) ve e-Beyanname'ye yükleme, işletme defterli mükelleflerde Defter Beyan dökümü, satış bilgisi isteyen yazılara hazır cevap ve daha hızlı müfettiş ekranları.
-• KDV düzeltme listesi
-• Düzeltme beyannamesi (BDP XML)
-• e-Beyanname'ye yükleme
-• Düzeltme verilmiş ay kilitlenmez
-• İşletme defteri: Defter Beyan
-• Satış bilgisi isteyen yazı
-• Müfettiş yazıları listesi
-• Daha hızlı müfettiş ekranları
-• Yeni e-Beyan KDV beyannameleri okunuyor
-• SGK e-Tebligat: bütün e-Devlet hesapları
+1.0.33
+e-Arşiv faturalarını tek şifreyle toplu onaylama, mükellefin portaldan kendi faturasını kesmesi, müfettiş yazılarında satıcıya yapılan ödemeler ve ödeme belgeleri, inceleme evraklarının kendiliğinden arşivlenmesi, eski klasörlerden eksiksiz aktarma.
+• e-Arşiv onayında şifre ekranı düzeldi
+• Taslakları toplu onaylama
+• Mükellef portaldan fatura keser
+• Satıcıya yapılan ödemeler
+• Ödeme belgeleri
+• İncelemeler klasörü
 • Eski klasörden evrak aktarma
-• Diğer
