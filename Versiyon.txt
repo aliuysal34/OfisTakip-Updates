@@ -1,9 +1,15 @@
-1.0.33
-e-Arşiv faturalarını tek şifreyle toplu onaylama, mükellefin portaldan kendi faturasını kesmesi, müfettiş yazılarında satıcıya yapılan ödemeler ve ödeme belgeleri, inceleme evraklarının kendiliğinden arşivlenmesi, eski klasörlerden eksiksiz aktarma.
-• e-Arşiv onayında şifre ekranı düzeldi
-• Taslakları toplu onaylama
-• Mükellef portaldan fatura keser
-• Satıcıya yapılan ödemeler
-• Ödeme belgeleri
-• İncelemeler klasörü
+1.0.34
+Çok bilgisayarlı ofislerde sabah açılışı hızlandı, güvenlik ve fidye yazılımına karşı korumalar güçlendi, maaş hacizleri takibi geldi, silinen belgeler 30 gün saklanıyor ve program sağlığı raporu eklendi.
+• Sabah açılışı hızlandı
+• Maaş hacizleri
+• Silinen belgeler 30 gün saklanıyor
+• Fidye yazılımına karşı yedek koruması
+• Önemli işlemler şifre ve bildirimle
+• Kilitlenen kullanıcıyı açma
+• Program sağlığı raporu
+• Ekran kendiliğinden güncelleniyor
+• e-Defter kutusu kendiliğinden
+• Ticaret Sicili Gazetesi
+• Müfettiş listesi daha temkinli
 • Eski klasörden evrak aktarma
+• Mükellef portalı ve cep
