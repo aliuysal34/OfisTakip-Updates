@@ -1,15 +1,7 @@
-1.0.34
-Çok bilgisayarlı ofislerde sabah açılışı hızlandı, güvenlik ve fidye yazılımına karşı korumalar güçlendi, maaş hacizleri takibi geldi, silinen belgeler 30 gün saklanıyor ve program sağlığı raporu eklendi.
-• Sabah açılışı hızlandı
-• Maaş hacizleri
-• Silinen belgeler 30 gün saklanıyor
-• Fidye yazılımına karşı yedek koruması
-• Önemli işlemler şifre ve bildirimle
-• Kilitlenen kullanıcıyı açma
-• Program sağlığı raporu
-• Ekran kendiliğinden güncelleniyor
-• e-Defter kutusu kendiliğinden
-• Ticaret Sicili Gazetesi
-• Müfettiş listesi daha temkinli
-• Eski klasörden evrak aktarma
-• Mükellef portalı ve cep
+1.0.35
+Fatura PDF'leri A4'e düzgün sığıyor, e-Arşiv taslağı onaydan önce müşteriye gönderilebiliyor, bulutta en son tam yedek abonelik bitse de saklanıyor ve güvenlik korumaları güçlendi.
+• Fatura PDF'i A4
+• e-Arşiv taslağını müşteriye gönderme
+• Birden çok dosyayı bir seferde ekleme
+• En son yedek hiç silinmez
+• Daha sağlam koruma
