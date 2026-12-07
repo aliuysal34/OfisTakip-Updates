@@ -1,10 +1,4 @@
-1.0.36
-Karşıt inceleme cevabı GİB'in yeni fatura şablonuna ve yeni e-Beyan KDV beyannamelerine uyumlu; yetkililere il ve vergi dairesi eklendi, şahıs firmasında firma sahibi kendiliğinden yetkili; her Uyras programının kendi rengi var.
-• Karşıt inceleme: GİB'in yeni fatura şablonu
-• Yeni e-Beyan KDV beyannameleri
-• Yetkililerde il ve vergi dairesi
-• Şahıs firmasında yetkili = firma sahibi
-• Sanayi sicil belge tarihi
-• Müfettiş yazıları: tablosuz 'Bilgi İsteme' yazısı
-• Yeni program simgesi
-• Güvenlik ve dayanıklılık
+1.0.37
+Müfettiş firmaları telefonla bildirdiyse yazı gelmeden de inceleme açılıyor; inceleme klasöründe aynı belgeler iki kez kopyalanmıyor.
+• Yazısız müfettiş incelemesi
+• İncelemeler klasöründe tek kopya
