@@ -1,7 +1,10 @@
-1.0.35
-Fatura PDF'leri A4'e düzgün sığıyor, e-Arşiv taslağı onaydan önce müşteriye gönderilebiliyor, bulutta en son tam yedek abonelik bitse de saklanıyor ve güvenlik korumaları güçlendi.
-• Fatura PDF'i A4
-• e-Arşiv taslağını müşteriye gönderme
-• Birden çok dosyayı bir seferde ekleme
-• En son yedek hiç silinmez
-• Daha sağlam koruma
+1.0.36
+Karşıt inceleme cevabı GİB'in yeni fatura şablonuna ve yeni e-Beyan KDV beyannamelerine uyumlu; yetkililere il ve vergi dairesi eklendi, şahıs firmasında firma sahibi kendiliğinden yetkili; her Uyras programının kendi rengi var.
+• Karşıt inceleme: GİB'in yeni fatura şablonu
+• Yeni e-Beyan KDV beyannameleri
+• Yetkililerde il ve vergi dairesi
+• Şahıs firmasında yetkili = firma sahibi
+• Sanayi sicil belge tarihi
+• Müfettiş yazıları: tablosuz 'Bilgi İsteme' yazısı
+• Yeni program simgesi
+• Güvenlik ve dayanıklılık
